@@ -1,14 +1,14 @@
 {
     "app":  {
-                "url":  "https://github.com/marketmesales-web/homeconnect/releases/download/v4.9.13/app.py",
-                "sha256":  "3f6f0a46ae4ba766d5f1d9ff61dc54def3e4210659396365b4486123d93f2626",
-                "bytes":  179912
+                "url":  "https://github.com/marketmesales-web/homeconnect/releases/download/v4.9.14/app.py",
+                "sha256":  "41d9529c4597db56279cc11bf1b76f05eb198c0fac67c9f2cd23fc91fbc4bb68",
+                "bytes":  180472
             },
     "setup":  {
-                  "url":  "https://github.com/marketmesales-web/homeconnect/releases/download/v4.9.13/HomeConnect-Setup-4.9.13.exe",
-                  "sha256":  "47b0812d3f44b513970d1203ca571b72d28000b1d7e42c17625b63835b1653c5",
-                  "bytes":  28193523
+                  "url":  "https://github.com/marketmesales-web/homeconnect/releases/download/v4.9.14/HomeConnect-Setup-4.9.14.exe",
+                  "sha256":  "05c452c6e22574d7c5a03ef60db9cee63322f969bd94419a72fb411bd027d1f2",
+                  "bytes":  28194466
               },
-    "version":  "4.9.13",
-    "notes":  "HomeConnect v4.9.13"
+    "version":  "4.9.14",
+    "notes":  "HomeConnect v4.9.14"
 }
